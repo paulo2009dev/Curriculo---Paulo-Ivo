@@ -30,7 +30,7 @@ Tratamento, estruturação e modelagem de conjuntos de dados para análise de re
 Construção de painéis analíticos interativos orientados à geração de insights e tomada de decisão lógic.
 
 **FORMAÇÃO ACADÊMICA & CURSOS TÉCNICOS**
-- Graduação em Análise e Desenvolvimento de Sistemas | Universidade de Uberaba (2026 – Atual)
+- Graduação em Sistemas de Informação | Universidade de Uberaba (2026 – Atual)
 - Graduação em Administração | Universidade Federal de Uberlândia - UFU (2022 – 2026)
 - Lógica de Programação em Java | AlgaWorks (02/2026)
 - Estruturação algorítmica, tipos de dados, estruturas condicionais e de repetição, vetores, listas e desenvolvimento modularizado
